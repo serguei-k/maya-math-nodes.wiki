@@ -1,6 +1,6 @@
 ## Angle
 ### AbsoluteAngle
-Returns the absolute value of an angle
+Get the absolute value of an angle
 
 Type | Name | Description
 ---- | ---- | -----------
@@ -8,7 +8,7 @@ Type | Name | Description
 ⬅️ _angle_ | output | Return value
 
 ### AddAngle
-Returns the sum of two angle values
+Add two angles together
 
 Type | Name | Description
 ---- | ---- | -----------
@@ -17,16 +17,16 @@ Type | Name | Description
 ⬅️ _angle_ | output | Return value
 
 ### DivideAngle
-Returns the quotient of two angle values
+Divide angle by value
 
 Type | Name | Description
 ---- | ---- | -----------
 ➡️ _angle_ | inputA | First input value
-➡️ _angle_ | inputB | Second input value
+➡️ _double_ | inputB | Second input value
 ⬅️ _angle_ | output | Return value
 
 ### MultiplyAngle
-Returns the product of two angle values
+Multiply angle by value
 
 Type | Name | Description
 ---- | ---- | -----------
@@ -35,7 +35,7 @@ Type | Name | Description
 ⬅️ _angle_ | output | Return value
 
 ### LerpAngle
-Returns the linear interpolation between two angle values
+Get linear interpolation between two angles
 
 Type | Name | Description
 ---- | ---- | -----------
@@ -45,7 +45,7 @@ Type | Name | Description
 ⬅️ _angle_ | output | Return value
 
 ### SubtractAngle
-Returns the difference of two angle values
+Subtract one angle from another
 
 Type | Name | Description
 ---- | ---- | -----------
@@ -55,7 +55,7 @@ Type | Name | Description
 
 ## Trig
 ### Acos
-Returns the acos of value
+Get the acos of value
 
 Type | Name | Description
 ---- | ---- | -----------
@@ -63,7 +63,7 @@ Type | Name | Description
 ⬅️ _angle_ | output | Return value
 
 ### Asin
-Returns the asin of value
+Get the asin of value
 
 Type | Name | Description
 ---- | ---- | -----------
@@ -71,7 +71,7 @@ Type | Name | Description
 ⬅️ _angle_ | output | Return value
 
 ### Atan
-Returns the atan of value
+Get the atan of value
 
 Type | Name | Description
 ---- | ---- | -----------
@@ -79,7 +79,7 @@ Type | Name | Description
 ⬅️ _angle_ | output | Return value
 
 ### Cos
-Returns the cos of angle
+Get the cos of angle
 
 Type | Name | Description
 ---- | ---- | -----------
@@ -87,7 +87,7 @@ Type | Name | Description
 ⬅️ _double_ | output | Return value
 
 ### Sin
-Returns the sin of angle
+Get the sin of angle
 
 Type | Name | Description
 ---- | ---- | -----------
@@ -95,7 +95,7 @@ Type | Name | Description
 ⬅️ _double_ | output | Return value
 
 ### Tan
-Returns the tan of angle
+Get the tan of angle
 
 Type | Name | Description
 ---- | ---- | -----------
