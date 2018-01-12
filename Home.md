@@ -79,7 +79,7 @@ Type | Name | Description
 ⬅️ _angle_ | output | Return value
 
 ### Cos
-Returns the cos of value
+Returns the cos of angle
 
 Type | Name | Description
 ---- | ---- | -----------
@@ -87,7 +87,7 @@ Type | Name | Description
 ⬅️ _double_ | output | Return value
 
 ### Sin
-Returns the sin of value
+Returns the sin of angle
 
 Type | Name | Description
 ---- | ---- | -----------
@@ -95,7 +95,7 @@ Type | Name | Description
 ⬅️ _double_ | output | Return value
 
 ### Tan
-Returns the tan of value
+Returns the tan of angle
 
 Type | Name | Description
 ---- | ---- | -----------
