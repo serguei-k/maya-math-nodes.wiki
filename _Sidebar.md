@@ -1,4 +1,11 @@
 # Table of Contents
+* [Angle](#angle)
+  * [AbsoluteAngle](#absoluteangle)
+  * [AddAngle](#addangle)
+  * [DivideAngle](#divideangle)
+  * [MultiplyAngle](#multiplyangle)
+  * [LerpAngle](#lerpangle)
+  * [SubtractAngle](#subtractangle)
 * [Trig](#trig)
   * [Acos](#acos)
   * [Asin](#asin)
