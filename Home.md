@@ -1,8 +1,8 @@
 # Table of Contents
-* [Trig](#Trig)
-  * [Cos](#Cos)
-  * [Sim](#Sin)
-  * [Tan](#Tan)
+* [Trig](#trig)
+  * [Cos](#cos)
+  * [Sim](#sin)
+  * [Tan](#tan)
 
 ## Categories
 
