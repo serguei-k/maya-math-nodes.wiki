@@ -6,7 +6,7 @@ Returns the acos of value
 Type | Name | Description
 ---- | ---- | -----------
 ➡️ _float_ | input | Input value
-➡️ _enum_ | type | Angle type (Degrees, Radians)
+➡️ _enum_ | type | Angle type (**Degrees**, Radians)
 ⬅️ _angle_ | output | Return value
 
 ### Asin
@@ -15,7 +15,7 @@ Returns the asin of value
 Type | Name | Description
 ---- | ---- | -----------
 ➡️ _float_ | input | Input value
-➡️ _enum_ | type | Angle type (Degrees, Radians)
+➡️ _enum_ | type | Angle type (**Degrees**, Radians)
 ⬅️ _angle_ | output | Return value
 
 ### Atan
@@ -24,7 +24,7 @@ Returns the atan of value
 Type | Name | Description
 ---- | ---- | -----------
 ➡️ _float_ | input | Input value
-➡️ _enum_ | type | Angle type (Degrees, Radians)
+➡️ _enum_ | type | Angle type (**Degrees**, Radians)
 ⬅️ _angle_ | output | Return value
 
 ### Cos
