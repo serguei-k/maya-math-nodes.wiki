@@ -31,7 +31,7 @@ Multiply angle by value
 Type | Name | Description
 ---- | ---- | -----------
 ➡️ _angle_ | inputA | First input value
-➡️ _angle_ | inputB | Second input value
+➡️ _double_ | inputB | Second input value
 ⬅️ _angle_ | output | Return value
 
 ### LerpAngle
