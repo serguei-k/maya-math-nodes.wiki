@@ -1,5 +1,3 @@
-# Categories
-
 ## Trig
 
 ### Cos
