@@ -1,5 +1,13 @@
-# Categories
+# Table of Contents
+* [Trig](#Trig)
+  * [Cos](#Cos)
+  * [Sim](#Sin)
+  * [Tan](#Tan)
+
+## Categories
+
 ## Trig
+
 ### Cos
 Returns the cos of value
 
