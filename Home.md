@@ -1,4 +1,4 @@
-Welcome to the maya-math-nodes wiki!
+### Welcome to the Maya Math Nodes Wiki
 
 #### Principles followed by this library
 - atomic nodes that perform a single operation
